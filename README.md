@@ -23,3 +23,20 @@ Bu bir araştırma kataloğudur; uyumluluk veya güvenlik garantisi değildir. K
 Original shortcut files remain with their respective publishers. This project links to them rather than redistributing third-party files. / Özgün kestirme dosyaları ilgili yayıncıların hakları altında kalır; proje dosyaları yeniden barındırmak yerine bağlantı verir.
 
 Research snapshot / Derleme tarihi: 2026-12-30.
+
+## Contributing / Katkıda bulunma
+
+Use the repository's Issues tab to report broken links or suggest a shortcut. Include the record ID or name, original source URL, installation URL (if available), iOS/app requirements, and a short description. Never submit private data or API keys.
+
+Kırık bağlantıları ve yeni kestirme önerilerini Issues sekmesinden bildir. Kayıt numarası/adı, özgün kaynak adresi, varsa kurulum adresi, iOS/uygulama gereksinimleri ve kısa açıklama ekle. Özel verileri veya API anahtarlarını paylaşma.
+
+## Files / Dosyalar
+
+- `index.html`: self-contained bilingual catalog / iki dilli, tek dosyalık katalog
+- `catalog.json`: catalog data with English and Turkish descriptions and recipes / Türkçe ve İngilizce açıklama ve tarifleri içeren veri dosyası
+- `template.html`: interface and search/filter logic / arayüz ve arama/filtre mantığı
+- `build.py`: regenerate the website after updating data / veriler güncellendikten sonra sayfayı yeniden üretir
+
+To update the catalog, edit `catalog.json` (keep existing record IDs), run `python3 build.py`, and commit the changed data and generated `index.html`. / Kataloğu güncellemek için `catalog.json` dosyasını düzenle (mevcut kayıt numaralarını koru), `python3 build.py` komutunu çalıştır ve değişen veri dosyasıyla üretilen `index.html` dosyasını birlikte kaydet.
+
+When GitHub Pages is enabled, the English view opens by default. The Turkish view can be linked with `?lang=tr`. / GitHub Pages etkinleştirildiğinde İngilizce görünüm varsayılan açılır. Türkçe görünüm için `?lang=tr` kullanılabilir.
